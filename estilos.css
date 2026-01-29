@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contenedor{
+    text-align: center;
+    padding: 2rem;
+}
+hr{
+    border-top: transparent;
+    border-bottom: 2px dotted black;
+    margin-bottom: 2rem;
+}
+
+.product-card .product-header img{
+    width:50rem; 
+    /* border-radius: 1rem; */
+    object-fit: cover;
+}
+
+.principalMario{
+        background: linear-gradient(to bottom, #ff99c8, #fcf6bd, #d0f4de, #a9def9, #e4c1f9);
+}
+
+
+.principalMk{
+    background: linear-gradient(90deg, #220901, #621708, #941b0c, #bc3908, #f6aa1c);
+}
+
+.tituloMario{
+    text-align: right;
+}
+
+.tituloMk{
+    text-align: left;
+}
+
+
+
+.product-card:hover .product-header .producto-add {
+    bottom: 0;
+}
+
+.product-header{
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    font-weight: bold; 
+    position: relative;
+    overflow: hidden;
+    height: 450px;
+}
+
+.product-header .producto-add{
+    background-color: rgba(238, 117, 18, 0.801);
+    color: white;
+    width: 100%;
+    padding: 1rem;
+    /* border-radius: 1rem; */
+    font-size: 1.2rem;
+    cursor: pointer;
+    position: absolute;
+    bottom: -54px;
+    transition: bottom 0.3s ease;
+}
+
